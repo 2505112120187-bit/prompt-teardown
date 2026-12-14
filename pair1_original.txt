@@ -1,0 +1,13 @@
+499 claimed 588.82 actual 588.82
+1249.75 claimed 1474.71 actual 1474.70
+1.005 claimed 1.01 (claimed for (1.005).toFixed(2)) actual 1.19
+0.5 claimed - actual 0.59
+100 claimed - actual 118.00
+2.5 claimed - actual 2.95
+1.25 claimed - actual 1.47
+8.5 claimed - actual 10.03
+10.075 claimed - actual 11.89
+(1.005).toFixed(2) = 1.00
+(2.5).toFixed(0) = 3  (1.45).toFixed(1)= 1.4  (8.345).toFixed(2)= 8.35
+exact 1.005 in binary: 1.00499999999999989342
+499*1.18 = 588.8199999999999  1249.75*1.18 = 1474.705

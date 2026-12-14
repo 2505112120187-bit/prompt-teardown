@@ -1,0 +1,9 @@
+fees tested: 1000001 original wrong: 16302
+first mismatches [paise, original, correct]: [[25,"0.29","0.30"],[125,"1.47","1.48"],[175,"2.06","2.07"],[225,"2.65","2.66"],[275,"3.24","3.25"]]
+ok 1 - AI examples
+ok 2 - halves round up
+ok 3 - edges
+ok 4 - exhaustive vs BigInt oracle
+# tests 4
+# pass 4
+# fail 0

@@ -1,0 +1,11 @@
+run 1: 5008c8f8515116ed4f6794ba29a9d265
+run 2: 5008c8f8515116ed4f6794ba29a9d265
+IV derived from password, identical every run: 5990e98ac4e5bb3f7f81f50325ffe183
+ok 1 - round trip
+ok 2 - same PAN -> different ciphertext
+ok 3 - tampered ciphertext rejected
+ok 4 - wrong key rejected
+ok 5 - bad input / missing key
+# tests 5
+# pass 5
+# fail 0

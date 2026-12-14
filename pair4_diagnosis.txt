@@ -1,0 +1,22 @@
+H1 "customer typed an invalid PAN": server regex on what customers type
+"QQQQQ0000Q"     raw valid: true
+"qqqqq0000q"     raw valid: false
+"  QQQQQ0000Q "  raw valid: true
+"QQQQQ0000Q\n"   raw valid: true
+
+H2 "client lowercases before sending": regex on body as sent by the client code
+"QQQQQ0000Q"     -> "qqqqq0000q"   passes: false
+"qqqqq0000q"     -> "qqqqq0000q"   passes: false
+"  QQQQQ0000Q "  -> "qqqqq0000q"   passes: false
+"QQQQQ0000Q\n"   -> "qqqqq0000q"   passes: false
+
+H3 "trailing newline / whitespace": regex on untrimmed input
+untrimmed with \n: false (JS $ w/o m flag does not match before \n)
+
+FIXED client:
+"QQQQQ0000Q"     -> "QQQQQ0000Q" passes: true | name kept as typed: Some Name
+"qqqqq0000q"     -> "QQQQQ0000Q" passes: true | name kept as typed: Some Name
+"  QQQQQ0000Q "  -> "QQQQQ0000Q" passes: true | name kept as typed: Some Name
+"QQQQQ0000Q\n"   -> "QQQQQ0000Q" passes: true | name kept as typed: Some Name
+
+10,000 VALID, upper-case PANs through the ORIGINAL client: accepted 0 rejected 10000

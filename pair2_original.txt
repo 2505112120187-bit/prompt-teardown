@@ -1,0 +1,9 @@
+undefined
+/home/claude/repo/pair2/original.js:4
+  const cipher = crypto.createCipher('aes-256-cbc', KEY);
+                        ^
+
+TypeError: crypto.createCipher is not a function
+    at encryptPan (/home/claude/repo/pair2/original.js:4:25)
+    at Object.<anonymous> (/home/claude/repo/pair2/original.js:8:13)
+exit=1
